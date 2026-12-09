@@ -1,10 +1,8 @@
 using System;
 using System.Collections.Generic;
-using System.IO;
-using System.Windows;
-using System.Windows.Media;
-using System.Windows.Shapes;
 using System.Data.SQLite;
+// Убираем неоднозначность Path: в этом файле используется только System.IO.Path
+using Path = System.IO.Path;
 
 namespace куровая
 {
