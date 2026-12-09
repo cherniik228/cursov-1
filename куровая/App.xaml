@@ -1,9 +1,9 @@
-﻿<Application x:Class="куровая.App"
+<Application x:Class="куровая.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:куровая"
-             StartupUri="MainWindow.xaml">
+             xmlns:local="clr-namespace:куровая">
+    <!-- Стартовое окно задаётся в коде (Startup): сначала окно входа/регистрации -->
     <Application.Resources>
-         
+
     </Application.Resources>
 </Application>
