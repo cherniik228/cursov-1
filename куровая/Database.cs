@@ -1,8 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Data.SQLite;
-// Убираем неоднозначность Path: в этом файле используется только System.IO.Path
-using Path = System.IO.Path;
 
 namespace куровая
 {
@@ -12,7 +10,8 @@ namespace куровая
     public static class Database
     {
         // Путь к файлу базы данных (рядом с exe)
-        public static string DbPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "rockets.db");
+        // Полное имя, чтобы не путать с System.Windows.Shapes.Path из WPF
+        public static string DbPath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "rockets.db");
         private static string ConnString = "Data Source=" + DbPath + ";Version=3;";
 
         /// <summary>
